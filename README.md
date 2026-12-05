@@ -1,2 +1,2 @@
-# c-programming
-print factorial number 
+C++programming language code
+palindrome
